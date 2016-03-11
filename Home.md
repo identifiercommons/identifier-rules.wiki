@@ -8,7 +8,7 @@ To cite this particular wiki: https://github.com/ResearchObject/identifier-rules
 
 # 10 Simple rules for design, provision, and reuse of identifiers for web-based life science data
 
-1. [Use established identifiers](Rule-1--Use-established-identifiers)
+1. [Use established identifiers](1-Use-established-identifiers)
 2. Design identifiers for use by others
 3. Help local identifiers travel well: document Prefix and Namespace
 4. Opt for simple durable web resolution
