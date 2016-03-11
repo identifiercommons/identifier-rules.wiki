@@ -6,6 +6,8 @@ Cite the original: [![doi:10.5281/zenodo.31765](https://zenodo.org/badge/doi/10.
 
 To cite this particular wiki: https://github.com/ResearchObject/identifier-rules/wiki
 
+# 10 Simple rules for design, provision, and reuse of identifiers for web-based life science data
+
 ## Rules
 
 1. Use established identifiers
