@@ -1,4 +1,4 @@
-_This is a wiki-version of the [10 Simple rules for design, provision, and reuse of identifiers for web-based life science data](http://dx.doi.org/10.5281/zenodo.31765).
+_This is a wiki adaptation of the [10 Simple rules for design, provision, and reuse of identifiers for web-based life science data](http://dx.doi.org/10.5281/zenodo.31765)._
 
 In general, use the citation: [![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.31765.svg)](http://dx.doi.org/10.5281/zenodo.31765)
 
