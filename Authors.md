@@ -1,39 +1,39 @@
-* **Julie A McMurry**, European Bioinformatics Institute (EMBL-EBI), European Molecular Biology Laboratory, Wellcome Trust Genome Campus, Hinxton, Cambridge, United Kingdom
-* Niklas Blomberg, ELIXIR Hub
-* Tony Burdett, European Bioinformatics Institute (EMBL-EBI), European Molecular Biology Laboratory, Wellcome Trust Genome Campus, Hinxton, Cambridge, United Kingdom
-* Nathalie Conte, European Bioinformatics Institute (EMBL-EBI), European Molecular Biology Laboratory, Wellcome Trust Genome Campus, Hinxton, Cambridge, United Kingdom
-* Michel Dumontier, Center for Biomedical Informatics Research, Stanford University, Stanford, California, USA
-* Donal Fellows, School of Computer Science, The University of Manchester, Manchester, United Kingdom
-* Alejandra Gonzalez-Beltran, Oxford e-Research Centre, University of Oxford, Oxford, United Kingdom
-* Philipp Gormanns, Institute of Experimental Genetics, Helmholtz Centre Munich -German Research Center for Environmental Health (GmbH), Neuherberg, Germany 
-* Janna Hastings, European Bioinformatics Institute (EMBL-EBI), European Molecular Biology Laboratory, Wellcome Trust Genome Campus, Hinxton, Cambridge, United Kingdom
-* Melissa A Haendel, Department of Medical Informatics and Epidemiology and OHSU Library, Oregon Health & Science University, Portland, USA.
-* Henning Hermjakob, European Bioinformatics Institute (EMBL-EBI), European Molecular Biology Laboratory, Wellcome Trust Genome Campus, Hinxton, Cambridge, United Kingdom
-* Jean-Karim Hériché, European Molecular Biology Laboratory, Heidelberg, Germany
-* Jon C Ison, Center for Biological Sequence Analysis, Department of Systems Biology, Technical University of Denmark, Lyngby, Denmark
-* Rafael C Jimenez, ELIXIR Hub, Wellcome Trust Genome Campus, Hinxton, Cambridge, United Kingdom
-* Simon Jupp, European Bioinformatics Institute (EMBL-EBI), European Molecular Biology Laboratory, Wellcome Trust Genome Campus, Hinxton, Cambridge, United Kingdom 
-* Nick Juty, European Bioinformatics Institute (EMBL-EBI), European Molecular Biology Laboratory, Wellcome Trust Genome Campus, Hinxton, Cambridge, United Kingdom
-* Camille Laibe, European Bioinformatics Institute (EMBL-EBI), European Molecular Biology Laboratory, Wellcome Trust Genome Campus, Hinxton, Cambridge, United Kingdom 
-* Nicolas Le Novère, European Bioinformatics Institute (EMBL-EBI), European Molecular Biology Laboratory, Wellcome Trust Genome Campus, Hinxton, Cambridge, United Kingdom; Babraham Institute, Cambridge, United Kingdom
-* James Malone, European Bioinformatics Institute (EMBL-EBI), European Molecular Biology Laboratory, Wellcome Trust Genome Campus, Hinxton, Cambridge, United Kingdom
-* Maria Jesus Martin, European Bioinformatics Institute (EMBL-EBI), European Molecular Biology Laboratory, Wellcome Trust Genome Campus, Hinxton, Cambridge, United Kingdom
-* Johanna R McEntyre, European Bioinformatics Institute (EMBL-EBI), European Molecular Biology Laboratory, Wellcome Trust Genome Campus, Hinxton, Cambridge, United Kingdom
-* Chris Morris, STFC, Daresbury Laboratory, Warrington, United Kingdom
-* Juha Muilu, Genomics Coordination Center, Department of Genetics, University Medical Center Groningen and Groningen Bioinformatics Center, University of Groningen, Groningen, Netherlands
-* Wolfgang Müller, SDBV, HITS, Heidelberg, Germany
-* Christopher J Mungall, Genomics Division, Lawrence Berkeley National Laboratory, Berkeley, CA, USA 
-* Philippe Rocca-Serra, Oxford e-Research Centre, University of Oxford, Oxford, United Kingdom
-* Susanna-Assunta Sansone, Oxford e-Research Centre, University of Oxford, Oxford, United Kingdom
-* Murat Sariyar, Institute of Pathology, Charite – University Medicine Berlin, Berlin, Germany; TMF – Technologie- und Methodenplattform e. V. Berlin, Germany
-* Jacky L Snoep MIB, University of Manchester, Manchester, UK; Department of Biochemistry, Stellenbosch University, Stellenbosch, South Africa
-* Natalie J Stanford, School of Computer Science, The University of Manchester, Manchester, United Kingdom
-* Neil Swainston, Manchester Centre for Synthetic Biology of Fine and Speciality Chemicals (SYNBIOCHEM), University of Manchester, Manchester, UK
-* Nicole L Washington, Genomics Division, Lawrence Berkeley National Laboratory, Berkeley, CA, USA
-* Alan R Williams, School of Computer Science, The University of Manchester, Manchester, United Kingdom 
-* Katherine Wolstencroft, Leiden Institute of Advanced Computer Science, Leiden University, Leiden, Netherlands
-* Carole Goble, School of Computer Science, The University of Manchester, Manchester, United Kingdom 
-* **Helen Parkinson**,  European Bioinformatics Institute (EMBL-EBI), European Molecular Biology Laboratory, Wellcome Trust Genome Campus, Hinxton, Cambridge, United Kingdom
+* **Julie A McMurry** (1)* 
+* Niklas Blomberg (2) 
+* Tony Burdett (1)
+* Nathalie Conte (1) 
+* Michel Dumontier (3) 
+* Donal Fellows (4)
+* Alejandra Gonzalez-Beltran (5)
+* Philipp Gormanns6, 
+* Janna Hastings1,
+* Melissa A Haendel7, 
+* Henning Hermjakob1, 
+* Jean-Karim Hériché8, 
+* Jon C Ison9, 
+* Rafael C Jimenez2, 
+* Simon Jupp1, 
+* Nick Juty1, 
+* Camille Laibe1, 
+* Nicolas Le Novère1,10, 
+* James Malone1, 
+* Maria Jesus Martin1, 
+* Johanna R McEntyre1, 
+* Chris Morris11, 
+* Juha Muilu12, 
+* Wolfgang Müller13, 
+* Christopher J Mungall14, 
+* Philippe Rocca-Serra5, 
+* Susanna-Assunta Sansone5, 
+* Murat Sariyar15,16, 
+* Jacky L Snoep17,18, 
+* Natalie J Stanford4, 
+* Neil Swainston19, 
+* Nicole L Washington14, 
+* Alan R Williams4, 
+* Katherine Wolstencroft20, 
+* Carole Goble4, 
+* Helen Parkinson1 
 
 1.	European Bioinformatics Institute (EMBL-EBI), European Molecular Biology Laboratory, Wellcome Trust Genome Campus, Hinxton, Cambridge, United Kingdom
 2.	ELIXIR Hub, Wellcome Trust Genome Campus, Hinxton, Cambridge, United Kingdom
