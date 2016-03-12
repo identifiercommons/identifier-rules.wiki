@@ -1,3 +1,4 @@
+## Original authors
 
 Authors of the [original paper](http://dx.doi.org/10.5281/zenodo.31765):
 
