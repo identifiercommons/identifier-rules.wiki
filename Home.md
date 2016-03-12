@@ -2,9 +2,9 @@ _This is a wiki adaptation of the [10 Simple rules for design, provision, and re
 
 ## Citation
 
-Original: [![doi:10.5281/zenodo.31765](https://zenodo.org/badge/doi/10.5281/zenodo.31765.svg)](http://dx.doi.org/10.5281/zenodo.31765)
+Original paper: [![doi:10.5281/zenodo.31765](https://zenodo.org/badge/doi/10.5281/zenodo.31765.svg)](http://dx.doi.org/10.5281/zenodo.31765)
 
-Wiki: https://github.com/ResearchObject/identifier-rules
+**Permalink URI**: https://w3id.org/id-rules/
 
 
 
