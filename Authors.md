@@ -2,9 +2,9 @@
 * Niklas Blomberg <sup>2</sup>
 * Tony Burdett <sup>1</sup>
 * Nathalie Conte <sup>1</sup>
-* Michel Dumontier (3) 
-* Donal Fellows (4)
-* Alejandra Gonzalez-Beltran (5)
+* Michel Dumontier <sup>3</sup> 
+* Donal Fellows <sup>4
+* Alejandra Gonzalez-Beltran <sup>5
 * Philipp Gormanns6, 
 * Janna Hastings1,
 * Melissa A Haendel7, 
