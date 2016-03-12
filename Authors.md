@@ -37,6 +37,11 @@ Authors of the [original paper](http://dx.doi.org/10.5281/zenodo.31765):
 * Carole Goble <sup>4</sup> http://orcid.org/0000-0003-1219-2137
 * Helen Parkinson <sup>1</sup> http://orcid.org/0000-0003-3035-4195
 
+
+## Wiki adaptations
+
+* Stian Soiland-Reyes <sup>4</sup> http://orcid.org/0000-0001-9842-9718
+
 ## Affiliations
 
 1.	European Bioinformatics Institute (EMBL-EBI), European Molecular Biology Laboratory, Wellcome Trust Genome Campus, Hinxton, Cambridge, United Kingdom
@@ -64,7 +69,3 @@ Authors of the [original paper](http://dx.doi.org/10.5281/zenodo.31765):
 ## Corresponding authors
 
 E-mail: mcmurry.julie@gmail.com, parkinson@ebi.ac.uk
-
-## Wiki adaptations
-
-Wiki adaptations by [Stian Soiland-Reyes](http://orcid.org/0000-0001-9842-9718), [eScience Lab](http://www.esciencelab.org.uk/), School of Computer Science, University of Manchester, UK.
