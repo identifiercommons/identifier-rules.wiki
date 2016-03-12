@@ -1,4 +1,4 @@
-Authors of the [original papers]()
+Authors of the [original paper](http://dx.doi.org/10.5281/zenodo.31765):
 
 * **Julie A McMurry** <sup>1* 
 * Niklas Blomberg <sup>2
