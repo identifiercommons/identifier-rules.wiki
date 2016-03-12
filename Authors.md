@@ -37,7 +37,7 @@ Authors of the [original paper](http://dx.doi.org/10.5281/zenodo.31765):
 * Carole Goble <sup>4
 * Helen Parkinson <sup>1
 
-
+## Affiliations
 
 1.	European Bioinformatics Institute (EMBL-EBI), European Molecular Biology Laboratory, Wellcome Trust Genome Campus, Hinxton, Cambridge, United Kingdom
 2.	ELIXIR Hub, Wellcome Trust Genome Campus, Hinxton, Cambridge, United Kingdom
