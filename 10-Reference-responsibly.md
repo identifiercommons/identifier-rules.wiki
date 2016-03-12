@@ -1,3 +1,4 @@
+# Rule 10: Reference responsibly
 
 The final rule describes referencing recommendations for data redistributors: data aggregators, who collect information from different sources and re-display it; data publishers, who disseminate scientific knowledge through publications; and online reference material.  
 
