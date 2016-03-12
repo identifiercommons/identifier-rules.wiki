@@ -14,28 +14,28 @@ Authors of the [original paper](http://dx.doi.org/10.5281/zenodo.31765):
 * Jean-Karim Hériché <sup>8</sup> http://orcid.org/0000-0001-6867-9425
 * Jon C Ison <sup>9</sup> http://orcid.org/0000-0001-6666-1520
 * Rafael C Jimenez <sup>2</sup> http://orcid.org/0000-0001-5404-7670
-* Simon Jupp <sup>1</sup> 
-* Nick Juty <sup>1</sup> 
-* Camille Laibe <sup>1</sup> 
-* Nicolas Le Novère <sup>1,10</sup> 
-* James Malone <sup>1</sup> 
-* Maria Jesus Martin <sup>1</sup> 
-* Johanna R McEntyre <sup>1</sup> 
-* Chris Morris <sup>11</sup> 
-* Juha Muilu <sup>12</sup> 
-* Wolfgang Müller <sup>13</sup> 
-* Christopher J Mungall <sup>14</sup> 
-* Philippe Rocca-Serra <sup>5</sup> 
-* Susanna-Assunta Sansone <sup>5</sup> 
-* Murat Sariyar <sup>15,16</sup> 
-* Jacky L Snoep <sup>17,18</sup> 
-* Natalie J Stanford <sup>4</sup> 
-* Neil Swainston <sup>19</sup> 
-* Nicole L Washington <sup>14</sup> 
-* Alan R Williams <sup>4</sup> 
-* Katherine Wolstencroft <sup>20
-* Carole Goble <sup>4</sup> 
-* Helen Parkinson <sup>1</sup> 
+* Simon Jupp <sup>1</sup> http://orcid.org/0000-0002-0643-3144
+* Nick Juty <sup>1</sup> http://orcid.org/0000-0002-2036-8350
+* Camille Laibe <sup>1</sup> http://orcid.org/0000-0002-4625-743X
+* Nicolas Le Novère <sup>1,10</sup> http://orcid.org/0000-0002-6309-7327
+* James Malone <sup>1</sup> http://orcid.org/0000-0002-1615-2899
+* Maria Jesus Martin <sup>1</sup> http://orcid.org/0000-0001-5454-2815
+* Johanna R McEntyre <sup>1</sup> http://orcid.org/0000-0002-1611-6935
+* Chris Morris <sup>11</sup> http://orcid.org/0000-0002-9533-5684
+* Juha Muilu <sup>12</sup> http://orcid.org/0000-0002-1034-5171
+* Wolfgang Müller <sup>13</sup> http://orcid.org/0000-0002-4980-3512
+* Christopher J Mungall <sup>14</sup> http://orcid.org/0000-0002-6601-2165
+* Philippe Rocca-Serra <sup>5</sup> http://orcid.org/0000-0001-9853-5668
+* Susanna-Assunta Sansone <sup>5</sup> http://orcid.org/0000-0001-5306-5690
+* Murat Sariyar <sup>15,16</sup> http://orcid.org/0000-0002-5595-689X
+* Jacky L Snoep <sup>17,18</sup> http://orcid.org/0000-0002-0405-8854
+* Natalie J Stanford <sup>4</sup> http://orcid.org/0000-0003-4958-0184
+* Neil Swainston <sup>19</sup> http://orcid.org/0000-0001-7020-1236
+* Nicole L Washington <sup>14</sup> http://orcid.org/0000-0001-8936-9143
+* Alan R Williams <sup>4</sup> http://orcid.org/0000-0003-3156-2105
+* Katherine Wolstencroft <sup>20 http://orcid.org/0000-0002-1279-5133
+* Carole Goble <sup>4</sup> http://orcid.org/0000-0003-1219-2137
+* Helen Parkinson <sup>1</sup> http://orcid.org/0000-0003-3035-4195
 
 ## Affiliations
 
