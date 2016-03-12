@@ -1,5 +1,7 @@
 # Rule 6: Make URIs clear and findable
 
+**Permalink URI**: https://w3id.org/id-rules/6
+
 Make URIs obvious to users, especially where these differ from access URLs or application pages. For instance, at the record-level, advertise the **permanent link** together with a statement about persistence. 
 
 For instance
