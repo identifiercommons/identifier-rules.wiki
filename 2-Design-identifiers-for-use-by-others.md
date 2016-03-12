@@ -17,7 +17,7 @@ We use the term [Local Resource Identifier](http://purl.org/spar/datacite/local-
 
 Two small considerations also make LRIs well suited for others to use in user-friendly compact notation and semantic web. We therefore recommend that LRIs:
 
-* Should not contain `:`, a reserved character for [CURIE](CURIE) parsing
+* Should not contain `:`, a reserved character for _CURIE_ parsing
 * If additional delimiters (other than `:` and `.`) are needed, prefer `-`. This guards against certain CURIE parsers splitting inappropriately.
 
 _This section edited from the [original](http://dx.doi.org/10.5281/zenodo.31765) to add sub-headlines._
