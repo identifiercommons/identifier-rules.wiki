@@ -8,7 +8,7 @@ Versioning and change history work well together, especially when multiple types
 
 A summary of versioning recommendations follows in [Tables 2a](#recommendation-for-record-level-versioning-with-uris) and [2b](#recommendation-for-database-release-versioning-with-uris) below. The article [Data publication consensus and controversies](http://dx.doi.org/10.12688/f1000research.3979.3) gives a more in-depth discussion of change management considerations. 
 
-If you version identifiers at the level of the individual record, you must version in the LRI after the dot per UniProt in Table 2a; this provides continuity in your site and also enables a single CURIE prefix to be used with any version, e.g.:
+If you version identifiers at the level of the individual record, you must version in the [Local Resource Identifier](Terminology) after the dot per UniProt in Table 2a; this provides continuity in your site and also enables a single CURIE prefix to be used with any version, e.g.:
 
 > `UniProt:P12345.3` → http://www.uniprot.org/uniprot/P12345.3.
 
