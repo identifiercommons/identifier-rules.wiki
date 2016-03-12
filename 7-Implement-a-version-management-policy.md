@@ -31,6 +31,5 @@ _Table 2b_
 
 Versioning may be done in the namespace (and ideally prefix):
 
-URI example: http://Jul2015.archive.ensembl.org/Mus_musculus/Gene/Summary?g=ENSMUSG00000033577
-
-CURIE example: `ENSEMBL-2015-07-MUSG:ENSMUSG00000033577`
+| URI example | http://Jul2015.archive.ensembl.org/Mus_musculus/Gene/Summary?g=ENSMUSG00000033577 |
+| CURIE example | `ENSEMBL-2015-07-MUSG:ENSMUSG00000033577` |
