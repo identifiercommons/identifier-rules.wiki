@@ -1,5 +1,7 @@
 # Rule 7: Implement a version-management policy
 
+**Permalink URI**: https://w3id.org/id-rules/7
+
 Changes in data resources impact how they can be referenced and used. If you issue identifiers, document the change history for the resource (see also [Rule 8](8-Do-not-re-assign-or-delete-identifiers)), or version the identifier itself, or do both and document these. 
 
 **Explicit versioning** is recommended if prevailing use of an unversioned identifier results in “breaking changes” (e.g., a change in the hypothesized cause of a disease). However, if new information about the entity emerges slowly and the changes are “non-breaking”, it is reasonable to instead maintain a machine-actionable change history wherein the changes are also categorized. 
