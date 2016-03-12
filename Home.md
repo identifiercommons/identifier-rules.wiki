@@ -16,7 +16,7 @@ To cite this particular wiki: https://github.com/ResearchObject/identifier-rules
 6. [Make URIs clear and findable](6-Make-URIs-clear-and-findable)
 7. [Implement a version management policy](7-Implement-a-version-management-policy)
 8. [Do not re-assign or delete identifiers](8-Do-not-re-assign-or-delete-identifiers)
-9. Document the identifiers you issue and use
+9. [Document the identifiers you issue and use](9-Document-the-identifiers-you-issue-and-use)
 10. [Reference responsibly](10-Reference-responsibly)
 
 ## Introduction
