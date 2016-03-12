@@ -1,6 +1,6 @@
-* **Julie A McMurry** (1)* 
-* Niklas Blomberg (2) 
-* Tony Burdett (1)
+* **Julie A McMurry** [1)]* 
+* Niklas Blomberg [2]
+* Tony Burdett [1]
 * Nathalie Conte (1) 
 * Michel Dumontier (3) 
 * Donal Fellows (4)
