@@ -1,3 +1,5 @@
+# Rule 2: Design identifiers for use by others
+
 Pre-existing identifiers should be referenced without modifications (see Rule 10). However, when new local identifiers are necessary, there are some design decisions that can facilitate their use in diverse contexts (spreadsheets, other databases, web applications, publications, etc.). 
 
 We use the term [Local Resource Identifier](http://purl.org/spar/datacite/local-resource-identifier-scheme) (LRI) to mean a publicly available identifier that is unique within a single dataset. 
