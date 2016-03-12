@@ -1,0 +1,18 @@
+# Rule 8: Do not reassign or delete identifiers
+
+Identifiers generated and publicly advertised must never be reassigned to a different record or deleted. If you issue identifiers, consider their full lifecycle: there is a fundamental difference between identifiers which point to experimental datasets (GenBank/ENA/DDBJ, PRIDE, etc.) and identifiers which point to a current understanding of a biological concept (Ensembl Gene, UniProt record, etc.). While experimental records are less likely to change, concept descriptions may evolve rapidly; even the nature and number of the relevant metadata fields change over time. Moreover, the very notion of identity is often strongly impacted by relationships (e.g., between concepts or processes). 
+
+Extensive changes cannot be captured with numerical suffixing alone. For instance, taxonomists may split or merge species, pathologists may split or merge diseases, or hypothesized entities may be proven not to exist (e.g. vaccine-induced autism). Global initiatives (Text S1) are actively exploring identifier strategies for such use cases. In the meantime, consider these recommendations:
+
+
+
+## Recommendations for identifier lifecycle management
+
+| Recommended handling | Example |
+| -------------------- | ------- |
+| **Obsoletion** : If an entry has been removed or deprecated, the original identifier must still resolve to a ‘tombstone page’. Reasons for obsolescence should be indicated. If the obsoleted ID is replaced by another ID, the replacement must be present and also described as automatic or suggested, preferably using the ontology properties iao:replaced_by and obo:consider, respectively.  | Single obsoleted identifier: http://www.uniprot.org/uniprot/A0AV18 |
+| The obsoleted ID must never be reassigned to another entity. A list of obsoleted IDs should be maintained. | 
+List of obsoleted identifiers: uniprot.org/help/deleted_accessions |
+| **Merging**: When two or more identifiers are merged, a new recipient identifier should be designated as the primary (citable) one and should contain information about the legacy identifiers it encompasses. Any legacy identifiers should continue to resolve via redirection to the primary identifier. | UniProt entries `Q57339` and `O08022` have been merged into `Q00626`. `Q57339` and `O08022` are redirected to `Q00626`. |
+| **Splitting:** If an identifier is split (demerged) into two or more new ones, new identifiers should be assigned to all the new entries. The legacy identifier must be obsoleted, must resolve, and should provide a warning and pointers to the new ones as per above. | UniProt entry `P29358` has been split into `P68250` and `P68251`. [P29358](http://www.uniprot.org/uniprot/P29358 ) displays a warning and links to the demerged entries. |
+
