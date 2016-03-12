@@ -6,7 +6,7 @@ Explicit versioning is recommended if prevailing use of an unversioned identifie
 
 A summary of versioning recommendations follows in Tables 2a and 2b below. The article [Data publication consensus and controversies](http://dx.doi.org/10.12688/f1000research.3979.3) gives a more in-depth discussion of change management considerations. 
 
-If you version identifiers at the level of the individual record, you must version in the LRI after the dot per UniProt in Table 2a; this provides continuity in your site and also enables a single CURIE prefix to be used with any version: UniProt:P12345.3  http://www.uniprot.org/uniprot/P12345.3.
+If you version identifiers at the level of the individual record, you must version in the LRI after the dot per UniProt in Table 2a; this provides continuity in your site and also enables a single CURIE prefix to be used with any version: `UniProt:P12345.3` → http://www.uniprot.org/uniprot/P12345.3.
 
 ## Recommendation for record-level versioning with URIs
 
@@ -29,7 +29,11 @@ _Table 2a_
 
 _Table 2b_
 
-Versioning may be done in the namespace (and ideally prefix):
+**Recommendation**: Versioning may be done in the namespace (and ideally prefix):
 
-| URI example | http://Jul2015.archive.ensembl.org/Mus_musculus/Gene/Summary?g=ENSMUSG00000033577 |
-| CURIE example | `ENSEMBL-2015-07-MUSG:ENSMUSG00000033577` |
+| Identifier type | Example | 
+| -----|--------- | ------- |
+| URI | http://Jul2015.archive.ensembl.org/Mus_musculus/Gene/Summary?g=ENSMUSG00000033577 |
+| CURIE | `ENSEMBL-2015-07-MUSG:ENSMUSG00000033577` |
+
+_This section was modified from the [original](http://dx.doi.org/10.5281/zenodo.31765) to add headers in Table 2b_.
