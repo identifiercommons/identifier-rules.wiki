@@ -17,7 +17,7 @@ To cite this particular wiki: https://github.com/ResearchObject/identifier-rules
 7. Implement a version management policy
 8. Do not re-assign or delete identifiers
 9. Document the identifiers you issue and use
-10. Reference responsibly
+10. [Reference responsibly](10-Reference-responsibly)
 
 ## Introduction
 
@@ -25,4 +25,4 @@ Life science data is evolving to be ever larger, more distributed, and more nati
 
 Building on these efforts and drawing on our experience, we focus on the use case of large-scale data integration: we outline the identifier qualities and best practices that we feel are most important in this context. Specifically, we propose actions that providers of online databases (repositories, registries, and knowledgebases) should take when designing new identifiers or maintaining existing ones (**Rules 1-9**). 
 
-In **Rule 10**, we conclude with guidance to data integrators and redistributors on how best to reference identifiers from these diverse sources. This article may also be useful to data generators and end users as it offers insight into the issues associated with data provision in a web environment. We call upon data providers to take a long-term view of their entities’ scope and lifecycle, and to consider [existing identifier platforms and services](https://doi.org/10.7717/peerj-cs.1). 
+In [Rule 10](10-Reference-responsibly), we conclude with guidance to data integrators and redistributors on how best to reference identifiers from these diverse sources. This article may also be useful to data generators and end users as it offers insight into the issues associated with data provision in a web environment. We call upon data providers to take a long-term view of their entities’ scope and lifecycle, and to consider [existing identifier platforms and services](https://doi.org/10.7717/peerj-cs.1). 
