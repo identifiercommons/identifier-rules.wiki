@@ -60,5 +60,11 @@ Authors of the [original paper](http://dx.doi.org/10.5281/zenodo.31765):
 19.	Manchester Centre for Synthetic Biology of Fine and Speciality Chemicals (SYNBIOCHEM), University of Manchester, Manchester, UK
 20.	Leiden Institute of Advanced Computer Science, Leiden University, Leiden, Netherlands
 
-* Corresponding authors
+
+## Corresponding authors
+
 E-mail: mcmurry.julie@gmail.com, parkinson@ebi.ac.uk
+
+## Wiki adaptations
+
+Wiki adaptations by [Stian Soiland-Reyes](http://orcid.org/0000-0001-9842-9718), [eScience Lab](http://www.esciencelab.org.uk/), School of Computer Science, University of Manchester, UK.
