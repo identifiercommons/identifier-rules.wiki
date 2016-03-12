@@ -1,11 +1,5 @@
 _This is a wiki adaptation of the [10 Simple rules for design, provision, and reuse of identifiers for web-based life science data](http://dx.doi.org/10.5281/zenodo.31765) by [Julie A McMurry, et al](Authors). ([Why?](https://github.com/ResearchObject/identifier-rules/#is-this-wiki-official)) Feel free to [contribute](Contribute)!_
 
-## Citation
-
-Cite the original: [![doi:10.5281/zenodo.31765](https://zenodo.org/badge/doi/10.5281/zenodo.31765.svg)](http://dx.doi.org/10.5281/zenodo.31765)
-
-To cite this particular wiki: https://github.com/ResearchObject/identifier-rules/wiki
-
 # 10 Simple rules for design, provision, and reuse of identifiers for web-based life science data
 
 1. [Use established identifiers](1-Use-established-identifiers)
