@@ -1,3 +1,5 @@
+**Permalink URI**: https://w3id.org/id-rules/glossary
+
 _Table S2_
 
 | Term | Definition |
