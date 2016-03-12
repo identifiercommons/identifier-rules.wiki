@@ -1,5 +1,7 @@
 An **identifier** is a sequence of characters that identifies an entity. 
 
+**Permalink URI**: https://w3id.org/id-rules/terminology
+
 **Local Resource Identifier** (LRI) is an identifier that is unique within the scope of a single database. 
 * Databases and library systems often refer to the LRI as an _Accession Number_.
 * LRI formats vary by provider and may have subparts; however subparts are non-uniform and therefore not described here. For example, a LRI may be opaque (e.g. `A0A022YWF9`) or recognizable (e.g. `ZDB-GENE-980526-388`)
