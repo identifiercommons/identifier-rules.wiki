@@ -22,7 +22,7 @@ _Table 2a_
 | Older versions must resolve | [P12345.1](http://www.uniprot.org/uniprot/P12345.1) |
 | Illegal or invalid version must produce an informative error message | [P12345.302](http://www.uniprot.org/uniprot/P12345.302) |
 | Link from older version to current version must be provided | [P12345.3](http://www.uniprot.org/uniprot/P12345.3) |
-| A list of all previous versions should be available | [P12345](http://www.uniprot.org/uniprot/P12345) <small>(see ‘history’ tab in user interface)</small>|
+| A list of all previous versions should be available | [P12345](http://www.uniprot.org/uniprot/P12345) <small>(see ‘History’ tab)</small>|
 | Two versions (or dates) should be comparable | http://www.uniprot.org/uniprot/P12345?version=* 
 
 ## Recommendation for database-release versioning with URIs
