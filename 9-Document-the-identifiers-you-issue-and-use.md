@@ -16,22 +16,11 @@ Supplemental Table S6 provides a set of questions that data providers and re-dis
 | Provider | Can machine-readable representations of your entities be accessed? If so, where and in what formats? | Must include |
 | Provider | What is the regular expression of your Local Resource Identifiers and URIs? | Strongly recommended |
 | Provider | Are there relationships between your identifiers? Where are these described? (See _Note 1_) | Should include |
-
-Provider
-Under what license are identifiers made available?
-Should include
-Provider
-Does the lifecycle of the entities potentially include versioning, splitting, merging, or deprecation? How are these changes managed, communicated, and synchronized between those using that entity?*  
-Must include
-Provider- Redistributor
-Do you identify entities that are also identified by others? Who are these others? Where are these mappings found and who, if anyone, maintains them?
-Strongly recommended
-Provider- Redistributor
-Do you reference identifiers that are issued by other authorities? If so, in what cases? How often are the identifiers synchronized? 
-Must include
-Provider- Redistributor
-If you reference identifiers that are issued by other authorities, what are the prefix-to-resolving-namespace mappings used? What is the source of these mappings (e.g. manual or identifier service). Where can your mappings be found?
-Must include
+| Provider | Under what license are identifiers made available? | Should include |
+| Provider | Does the lifecycle of the entities potentially include versioning, splitting, merging, or  deprecation? How are these changes managed, communicated, and synchronized between those using that entity? (See _Note 1_) | Must include |
+| Provider-Redistributor | Do you identify entities that are also identified by others? Who are these others? Where are these mappings found and who, if anyone, maintains them? | Strongly recommended |
+| Provider-Redistributor | Do you reference identifiers that are issued by other authorities? If so, in what cases? How often are the identifiers synchronized?  | Must include |
+| Provider-Redistributor | If you reference identifiers that are issued by other authorities, what are the prefix-to-resolving-namespace mappings used? What is the source of these mappings (e.g. manual or identifier service). Where can your mappings be found? | Must include |
 
 **Note 1**: Adapted from the Linked open data institute recommendations [LODI]
 
