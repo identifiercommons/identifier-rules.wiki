@@ -39,7 +39,9 @@ Authors of the [original paper](http://dx.doi.org/10.5281/zenodo.31765):
 * Helen Parkinson <sup>1</sup> http://orcid.org/0000-0003-3035-4195
 
 
-## Wiki adaptations
+## Adaptations
+
+Adaptations for this wiki were made by:
 
 * Stian Soiland-Reyes <sup>4</sup> http://orcid.org/0000-0001-9842-9718
 
