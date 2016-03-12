@@ -1,7 +1,7 @@
-* **Julie A McMurry** [1)]* 
-* Niklas Blomberg [2]
-* Tony Burdett [1]
-* Nathalie Conte (1) 
+* **Julie A McMurry** <sup>1</sup>* 
+* Niklas Blomberg <sup>2</sup>
+* Tony Burdett <sup>1</sup>
+* Nathalie Conte <sup>1</sup>
 * Michel Dumontier (3) 
 * Donal Fellows (4)
 * Alejandra Gonzalez-Beltran (5)
