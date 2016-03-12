@@ -14,7 +14,7 @@ To cite this particular wiki: https://github.com/ResearchObject/identifier-rules
 4. [Opt for simple durable web resolution](4-Simple-durable-web-resolution)
 5. [Avoid embedding meaning](5-Avoid-embedding-meaning)
 6. [Make URIs clear and findable](6-Make-URIs-clear-and-findable)
-7. Implement a version management policy
+7. [Implement a version management policy](7-Implement-a-version-management-policy)
 8. Do not re-assign or delete identifiers
 9. Document the identifiers you issue and use
 10. [Reference responsibly](10-Reference-responsibly)
