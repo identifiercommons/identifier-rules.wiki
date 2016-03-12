@@ -1,4 +1,4 @@
-Rule 6: Make URIs clear and findable
+# Rule 6: Make URIs clear and findable
 
 Make URIs obvious to users, especially where these differ from access URLs or application pages. For instance, at the record-level, advertise the **permanent link** together with a statement about persistence. 
 
