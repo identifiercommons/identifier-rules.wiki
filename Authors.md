@@ -1,3 +1,4 @@
+
 * **Julie A McMurry** <sup>1* 
 * Niklas Blomberg <sup>2
 * Tony Burdett <sup>1
@@ -33,7 +34,9 @@
 * Alan R Williams <sup>4
 * Katherine Wolstencroft <sup>20
 * Carole Goble <sup>4
-* Helen Parkinson <sup>1 
+* Helen Parkinson <sup>1
+
+
 
 1.	European Bioinformatics Institute (EMBL-EBI), European Molecular Biology Laboratory, Wellcome Trust Genome Campus, Hinxton, Cambridge, United Kingdom
 2.	ELIXIR Hub, Wellcome Trust Genome Campus, Hinxton, Cambridge, United Kingdom
