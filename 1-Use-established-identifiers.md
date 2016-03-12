@@ -1,6 +1,6 @@
 # Rule 1: Use established identifiers
 
-**URI**: https://w3id.org/id-rules/1
+**Permalink URI**: https://w3id.org/id-rules/1
 
 If you manage an online database (repository, registry, or knowledgebase), you are likely to have new entities to identify. You might also issue alternate identifiers for external entities, for example to reduce risks posed by dependency on an outside source or to identify meaningful differences in an entity, its state, or its representation. 
 
