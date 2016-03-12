@@ -1,0 +1,5 @@
+# Rule 9: Document the identifiers you issue and use
+
+The global-scale identification cycle is a shared responsibility and provider/consumer roles often overlap in the context of data integration. Whether you issue your own identifiers or just reference those of others, you must document your identifier policies. 
+
+Supplemental Table S6 provides a set of questions that data providers and re-distributors can use to develop such documentation. Documentation should be published alongside and/or included together in a dataset description, as outlined in the recommendations for Dataset Descriptions developed by the W3C Semantic Web in the [Health Care and Life Sciences Interest Group](https://www.w3.org/TR/hcls-dataset/#s6_3) . For examples of such documentation see [ChEMBL](http://www.w3.org/TR/hcls-dataset/#appendix_1) and [Monarch](https://github.com/monarch-initiative/dipper/#identifiers) ; the format may vary. 
