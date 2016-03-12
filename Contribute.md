@@ -2,7 +2,9 @@ To contribute to this wiki, please feel free to **edit** a page using your GitHu
 
 ## Contact
 
-For any questions about the rules or the original paper, contact the [corresponding authors](https://github.com/ResearchObject/identifier-rules/wiki/Authors#corresponding-authors).
+For any comments and questions about the original paper, contact the [corresponding authors](https://github.com/ResearchObject/identifier-rules/wiki/Authors#corresponding-authors).
+
+For comments and questions about this wiki adaptations, raise an [issue](https://github.com/ResearchObject/identifier-rules/issues).
 
 ## Remember to describe your changes
 
@@ -12,3 +14,4 @@ _This section was edited from the [original](http://dx.doi.org/10.5281/zenodo.31
 
 General typography edits etc. are covered by the footer text and don't need to be declared again on each page.
 
+Remember to add yourself as an [Author](Authors#adaptations) if you add any substantial Work (e.g. anything beyond typos).
