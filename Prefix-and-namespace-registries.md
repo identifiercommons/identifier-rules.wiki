@@ -1,3 +1,5 @@
+**Permalink URI**: https://w3id.org/id-rules/registries
+
 _Table S3_
 
 | Prefix registry | Scope | Note | Registers Native Prefix | Registers Native Resolving Namespace | Functions as a resolver |
