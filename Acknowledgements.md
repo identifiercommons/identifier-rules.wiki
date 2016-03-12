@@ -6,6 +6,7 @@ J McMurry, T Burdett,  N Juty, and S Jupp were supported in part by the [BioMedB
 [ELIXIR core funds](https://www.elixir-europe.org/about/funding-model) supported N Blomberg, R Jimenez. 
 
 The **European Commission** provided additional support for:
+
 * Simon Jupp under grant number [601043](http://cordis.europa.eu/projects/601043) (“DIACHRON”)
 * N Juty and H Hermjakob under grant number [312455](http://cordis.europa.eu/project/rcn/104477_en.html) (“Infrastructure for Systems Biology - Europe (ISBE)”). 
 * The Drug Disease Model Resources grant number DDMoRe [115156](http://www.imi.europa.eu/content/ddmore) (“Innovative Medicines Initiative”) supported C. Laibe. 
@@ -30,4 +31,4 @@ Additional support for CJ Mungall and NL Washington was received from the Direct
 
 The authors wish to thank [Mary Todd Bergman](http://orcid.org/0000-0002-7033-5362), [Ewan Birney](http://orcid.org/0000-0001-8314-8497), [Fiona Cunningham](http://orcid.org/0000-0002-7445-2419), [Richard Cyganiak](http://orcid.org/0000-0001-9950-520), [Adam Faulconbridge](http://orcid.org/0000-0002-4733-3270), [Andrew M Jenkinson](http://orcid.org/0000-0002-0703-6984), [Sirarat Sarntivijai](http://orcid.org/0000-0002-2548-641X), [Stephanie Suhr](http://orcid.org/0000-0001-7588-5673), [Nicole Vasilevsky](http://orcid.org/0000-0001-5208-3432), and [Eleanor Williams](http://orcid.org/0000-0002-0851-7990) for their valuable feedback and suggestions. We also wish to thank the [BioMedBridges Scientific Advisory Board](http://www.biomedbridges.eu/scientific-advisory-board) for the suggestion to address this important issue and the reviewers for their constructive comments.
 
-_This section was modified to link to BioMedBridges_.
+_This section was modified to move from prose to bullet points_.
