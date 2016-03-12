@@ -12,7 +12,7 @@ For comments and questions about this wiki adaptations, raise an [issue](https:/
 
 ## Remember to describe your changes
 
-Note that as this wiki is an adaptation of an [original work](http://dx.doi.org/10.5281/zenodo.31765), licensed under the [Creative Commons Attribution license](http://creativecommons.org/licenses/by/4.0/), we must include a note of any changes. A good way is to do this at the bottom of the page, e.g.:
+Note that as this wiki is an adaptation of an [original work](http://dx.doi.org/10.5281/zenodo.31765), licensed under the [Creative Commons Attribution license](http://creativecommons.org/licenses/by/4.0/), we must include a note of any changes. A good way is to do this at the bottom of the page in _italics_, e.g.:
 
 > _This section was edited from the [original](http://dx.doi.org/10.5281/zenodo.31765) to include references to http://example.com/_
 
