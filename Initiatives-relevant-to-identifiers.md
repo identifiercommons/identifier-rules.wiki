@@ -1,3 +1,5 @@
+_Text S1_
+
 * [BD2K (Big Data 2 Knowledge)](http://bd2k.nih.gov/) is a US program supports a variety of initiatives aimed at making better use of the diversity of biomedical data, including various data integration efforts. 
 * [BioMedBridges](http://www.biomedbridges.eu/) is an implementation-driven project to integrate data that facilitates translational research.
 * [DataCite](https://www.datacite.org/) is interested in enabling the persistent identification of data, and develops and supports the standards required to achieve this.
