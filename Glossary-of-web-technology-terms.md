@@ -1,0 +1,8 @@
+_Table S2_
+
+| Term | Definition |
+| ---- | ---------- | 
+| ASCII | [ASCII](http://en.wikipedia.org/wiki/ASCII) is a 7-bit character set containing 128 characters. It contains the numbers from 0-9, the uppercase and lowercase English letters from A to Z, and some special characters. UTF-8 comprises some non-ASCII characters that may be used in Internationalized Resource Identifiers (IRI), however since non-ASCII characters are not allowed in URIs, ASCII is the least problematic choice. |
+| Backus Naur Form (BNF) | [BNF](https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_Form) (Backus Normal Form or Backus–Naur Form) is a standard context-free notation technique used to describe the syntax of computer languages. It is applied where exact descriptions of languages are needed: for instance, in official language specifications, in manuals, in instruction sets, and in textbooks on programming language theory. | 
+| Content drift | > The resource identified by a URI may change over time and hence, the content at the end of the URI may evolve, even to such an extent that it ceases to be representative of the content that was originally referenced  (source: [doi:10.1371/journal.pone.0115253](http://dx.doi.org/10.1371/journal.pone.0115253#s1title)
+| Content negotiation | > [Content negotiation](http://en.wikipedia.org/wiki/Content_negotiation ) is a mechanism defined in the HTTP specification that makes it possible to serve different versions of a document (or more generally, a resource representation) at the same URI, so that user agents can specify which version fit their capabilities the best. (See also [RFC2616](http://www.w3.org/Protocols/rfc2616/rfc2616-sec12.html))
