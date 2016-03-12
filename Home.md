@@ -1,4 +1,4 @@
-_This is a wiki adaptation of the [10 Simple rules for design, provision, and reuse of identifiers for web-based life science data](http://dx.doi.org/10.5281/zenodo.31765) by [Julie A McMurry, et al](Authors). Feel free to [contribute](Contribute)!
+_This is a wiki adaptation of the [10 Simple rules for design, provision, and reuse of identifiers for web-based life science data](http://dx.doi.org/10.5281/zenodo.31765) by [Julie A McMurry, et al](Authors). Feel free to [contribute](Contribute)!_
 
 ## Citation
 
