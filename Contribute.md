@@ -10,5 +10,5 @@ Note that as this wiki is an adaptation of an [original work](http://dx.doi.org/
 
 _This section was edited from the [original](http://dx.doi.org/10.5281/zenodo.31765) to include references to http://example.com/_
 
-General typography edits etc. are covered by the [footer text](_Footer) and don't need to be declared again on each page.
+General typography edits etc. are covered by the footer text and don't need to be declared again on each page.
 
