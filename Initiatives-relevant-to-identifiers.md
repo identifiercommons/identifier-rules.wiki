@@ -1,3 +1,5 @@
+**Permalink URI**: https://w3id.org/id-rules/initiatives
+
 _Text S1_
 
 * [BD2K (Big Data 2 Knowledge)](http://bd2k.nih.gov/) is a US program supports a variety of initiatives aimed at making better use of the diversity of biomedical data, including various data integration efforts. 
