@@ -1,4 +1,8 @@
+## Edit
+
 To contribute to this wiki, please feel free to **edit** a page using your GitHub account, or raise an [issue](https://github.com/ResearchObject/identifier-rules/issues).
+
+Edits should not change the [original rules](http://dx.doi.org/10.5281/zenodo.31765) (except for changes in a newer upstream version), but might amend their pages by clarifying examples, updating hyperlinks, fix typography and tweak formatting.
 
 ## Contact
 
