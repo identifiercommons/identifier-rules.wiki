@@ -16,7 +16,6 @@ _Table 2a_
 
 | Recommendation | Example |
 | -------------- | -------- |
-
 | Version information should follow after a dot | [P12345.3](http://www.uniprot.org/uniprot/P12345.3) |
 | Base resource must resolve (302 redirect) to most recent version | [P12345](http://www.uniprot.org/uniprot/P12345) |
 | Base resource should be deterministically convertible from version | [P12345.1](http://www.uniprot.org/uniprot/P12345.1) to [P12345](http://www.uniprot.org/uniprot/P12345) |
