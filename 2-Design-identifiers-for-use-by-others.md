@@ -11,7 +11,7 @@ We use the term [Local Resource Identifier](http://purl.org/spar/datacite/local-
 * Should avoid problem patterns; this avoids misinterpretation whether as dates, [exponents in spreadsheets](http://dx.doi.org/10.1186/1471-2105-5-80), or unintended words.
 * Should adhere to a fixed, documented case convention, preferably one that is case insensitive; this avoids accidental collisions.
 * Must adhere to a formal pattern (regular expression); this facilitates but does not guarantee validation and retrieval from scientific text. Consider a fixed length of 8-16 characters (according to the anticipated number of required LRIs). A pattern may be extended if all available identifiers are issued, but existing identifiers must not be changed. To minimize global LRI collisions, it is considerate to tightly specify your pattern (e.g. using two or more fixed letters at the start). 
-* Should ideally not contain `.` except to denote version where appropriate (see Rule 7)
+* Should ideally not contain `.` except to denote version where appropriate (see [Rule 7](7-Implement-a-version-management-policy))
 
 ## 
 
