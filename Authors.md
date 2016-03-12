@@ -1,41 +1,41 @@
 Authors of the [original paper](http://dx.doi.org/10.5281/zenodo.31765):
 
-* **Julie A McMurry** <sup>1* 
-* Niklas Blomberg <sup>2
-* Tony Burdett <sup>1
-* Nathalie Conte <sup>1
-* Michel Dumontier <sup>3
-* Donal Fellows <sup>4
-* Alejandra Gonzalez-Beltran <sup>5
-* Philipp Gormanns <sup>6 
-* Janna Hastings <sup>1
-* Melissa A Haendel <sup>7
-* Henning Hermjakob <sup>1
-* Jean-Karim Hériché <sup>8
-* Jon C Ison <sup>9
-* Rafael C Jimenez <sup>2
-* Simon Jupp <sup>1
-* Nick Juty <sup>1
-* Camille Laibe <sup>1
-* Nicolas Le Novère <sup>1,10
-* James Malone <sup>1
-* Maria Jesus Martin <sup>1
-* Johanna R McEntyre <sup>1
-* Chris Morris <sup>11
-* Juha Muilu <sup>12
-* Wolfgang Müller <sup>13
-* Christopher J Mungall <sup>14
-* Philippe Rocca-Serra <sup>5
-* Susanna-Assunta Sansone <sup>5
-* Murat Sariyar <sup>15,16
-* Jacky L Snoep <sup>17,18
-* Natalie J Stanford <sup>4
-* Neil Swainston <sup>19
-* Nicole L Washington <sup>14
-* Alan R Williams <sup>4
+* **Julie A McMurry** <sup>1*</sup> http://orcid.org/0000-0002-9353-5498
+* Niklas Blomberg <sup>2</sup> http://orcid.org/0000-0003-4155-5910
+* Tony Burdett <sup>1</sup> http://orcid.org/0000-0002-2513-5396
+* Nathalie Conte <sup>1</sup> http://orcid.org/0000-0002-1010-3121
+* Michel Dumontier <sup>3</sup> http://orcid.org/0000-0003-4727-9435
+* Donal Fellows <sup>4</sup> http://orcid.org/0000-0002-9091-5938
+* Alejandra Gonzalez-Beltran <sup>5</sup> http://orcid.org/0000-0003-3499-8262
+* Philipp Gormanns <sup>6 </sup> http://orcid.org/0000-0001-9823-1621
+* Janna Hastings <sup>1</sup> http://orcid.org/0000-0002-3469-4923
+* Melissa A Haendel <sup>7</sup> http://orcid.org/0000-0001-9114-8737
+* Henning Hermjakob <sup>1</sup> http://orcid.org/0000-0001-8479-0262
+* Jean-Karim Hériché <sup>8</sup> http://orcid.org/0000-0001-6867-9425
+* Jon C Ison <sup>9</sup> http://orcid.org/0000-0001-6666-1520
+* Rafael C Jimenez <sup>2</sup> http://orcid.org/0000-0001-5404-7670
+* Simon Jupp <sup>1</sup> 
+* Nick Juty <sup>1</sup> 
+* Camille Laibe <sup>1</sup> 
+* Nicolas Le Novère <sup>1,10</sup> 
+* James Malone <sup>1</sup> 
+* Maria Jesus Martin <sup>1</sup> 
+* Johanna R McEntyre <sup>1</sup> 
+* Chris Morris <sup>11</sup> 
+* Juha Muilu <sup>12</sup> 
+* Wolfgang Müller <sup>13</sup> 
+* Christopher J Mungall <sup>14</sup> 
+* Philippe Rocca-Serra <sup>5</sup> 
+* Susanna-Assunta Sansone <sup>5</sup> 
+* Murat Sariyar <sup>15,16</sup> 
+* Jacky L Snoep <sup>17,18</sup> 
+* Natalie J Stanford <sup>4</sup> 
+* Neil Swainston <sup>19</sup> 
+* Nicole L Washington <sup>14</sup> 
+* Alan R Williams <sup>4</sup> 
 * Katherine Wolstencroft <sup>20
-* Carole Goble <sup>4
-* Helen Parkinson <sup>1
+* Carole Goble <sup>4</sup> 
+* Helen Parkinson <sup>1</sup> 
 
 ## Affiliations
 
