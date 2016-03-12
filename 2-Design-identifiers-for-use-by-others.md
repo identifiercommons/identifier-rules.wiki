@@ -1,6 +1,6 @@
 # Rule 2: Design identifiers for use by others
 
-**URI**: https://w3id.org/id-rules/2
+**Permalink URI**: https://w3id.org/id-rules/2
 
 Pre-existing identifiers should be referenced without modifications (see Rule 10). However, when new local identifiers are necessary, there are some design decisions that can facilitate their use in diverse contexts (spreadsheets, other databases, web applications, publications, etc.). 
 
