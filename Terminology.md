@@ -9,4 +9,4 @@ An **identifier** is a sequence of characters that identifies an entity.
 * When referring to compact URIs (**CURIES**), we mean an identifier comprised of `<Prefix>:<LRI>` wherein prefix is deterministically expandable to a resolving namespace (see below) which alone is the basis for the CURIE’s global uniqueness. An example of a CURIE is `ZFIN:ZDB-GENE-980526-388`
 * A **resolving namespace** is a se­quence of characters which, when prepended to the LRI, yields the URI. In the ZFIN example above, the prefix is ZFIN and the resolving namespace is http://zfin.org/
 
-See also Fig 1 and glossary (Table S2) for additional terms and concepts.
+See also [Examples of provisioning resolvable URIs](Examples-of-provisioning-resolvable-URIs) and glossary (Table S2) for additional terms and concepts.
