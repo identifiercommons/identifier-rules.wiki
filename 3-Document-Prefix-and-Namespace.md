@@ -1,5 +1,7 @@
 # Rule 3: Help local identifiers travel well by documenting Prefix and Namespace
 
+**Permalink URI**: https://w3id.org/id-rules/3
+
 **TODO**: This wiki page [lacks hyperlinks](https://github.com/ResearchObject/identifier-rules/issues/2).
 
 Data does not live in silos: it is reused, broken into parts and integrated with other data, most notably in database external references (aka “XRefs”), in the Semantic Web, and in publications (articles and research datasets). The Local Resource Identifier (Box 2) alone is insufficient for these tasks because it is only guaranteed to be locally unique. For instance, the LRI “9606” corresponds to numerous entities whose local accessions are based on simple digits, including: a Pubmed article, a CGNC gene, a PubChem chemical, as well as an NCBI taxon, a BOLD taxon, and a GRIN taxon. 
