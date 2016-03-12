@@ -7,3 +7,31 @@ Explicit versioning is recommended if prevailing use of an unversioned identifie
 A summary of versioning recommendations follows in Tables 2a and 2b below. The article [Data publication consensus and controversies](http://dx.doi.org/10.12688/f1000research.3979.3) gives a more in-depth discussion of change management considerations. 
 
 If you version identifiers at the level of the individual record, you must version in the LRI after the dot per UniProt in Table 2a; this provides continuity in your site and also enables a single CURIE prefix to be used with any version: UniProt:P12345.3  http://www.uniprot.org/uniprot/P12345.3.
+
+## Recommendation for record-level versioning with URIs
+
+_Table 2a_
+
+(for clarity, LRI only is shown below)
+
+| Recommendation | Example |
+| -------------- | -------- |
+
+| Version information should follow after a dot | [P12345.3](http://www.uniprot.org/uniprot/P12345.3) |
+| Base resource must resolve (302 redirect) to most recent version | [P12345](http://www.uniprot.org/uniprot/P12345) |
+| Base resource should be deterministically convertible from version | [P12345.1](http://www.uniprot.org/uniprot/P12345.1) to [P12345](http://www.uniprot.org/uniprot/P12345) |
+| Older versions must resolve | [P12345.1](http://www.uniprot.org/uniprot/P12345.1) |
+| Illegal or invalid version must produce an informative error message | [P12345.302](http://www.uniprot.org/uniprot/P12345.302) |
+| Link from older version to current version must be provided | [P12345.3](http://www.uniprot.org/uniprot/P12345.3) |
+| A list of all previous versions should be available | [P12345](http://www.uniprot.org/uniprot/P12345) <small>(see ‘history’ tab in user interface)</small>|
+| Two versions (or dates) should be comparable | http://www.uniprot.org/uniprot/P12345?version=* 
+
+## Recommendation for database-release versioning with URIs
+
+_Table 2b_
+
+Versioning may be done in the namespace (and ideally prefix):
+
+URI example: http://Jul2015.archive.ensembl.org/Mus_musculus/Gene/Summary?g=ENSMUSG00000033577
+
+CURIE example: `ENSEMBL-2015-07-MUSG:ENSMUSG00000033577`
