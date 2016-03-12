@@ -22,6 +22,6 @@ Supplemental Table S6 provides a set of questions that data providers and re-dis
 | Provider-Redistributor | Do you reference identifiers that are issued by other authorities? If so, in what cases? How often are the identifiers synchronized?  | Must include |
 | Provider-Redistributor | If you reference identifiers that are issued by other authorities, what are the prefix-to-resolving-namespace mappings used? What is the source of these mappings (e.g. manual or identifier service). Where can your mappings be found? | Must include |
 
-**Note 1**: Adapted from the Linked open data institute recommendations [LODI]
+**Note 1**: Adapted from the [Metadata Recommendations For Linked Open Data Vocabularies ](http://lov.okfn.org/Recommendations_Vocabulary_Design.pdf)
 
-**Note 2**: If your LRIs already have a colon, make it clear to users what your preferred corresponding compact URI syntax is. We recommend referencing the LRI as if it were already a compact URI. For instance, the case of GO:0007049, the prefix ‘GO’ can be expanded to http://purl.obolibrary.org/obo/GO_ and prepended to the numeric fragment to yield http://purl.obolibrary.org/obo/GO_0007049, in accordance with their documentation
+**Note 2**: If your LRIs already have a colon, make it clear to users what your preferred corresponding compact URI syntax is. We recommend referencing the LRI as if it were already a compact URI. For instance, the case of `GO:0007049`, the prefix `GO` can be expanded to `http://purl.obolibrary.org/obo/GO_` and prepended to the numeric fragment (after `:`) to yield http://purl.obolibrary.org/obo/GO_0007049, in accordance with their documentation.
