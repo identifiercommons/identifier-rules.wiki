@@ -1,39 +1,39 @@
-* **Julie A McMurry** <sup>1</sup>* 
-* Niklas Blomberg <sup>2</sup>
-* Tony Burdett <sup>1</sup>
-* Nathalie Conte <sup>1</sup>
-* Michel Dumontier <sup>3</sup> 
+* **Julie A McMurry** <sup>1* 
+* Niklas Blomberg <sup>2
+* Tony Burdett <sup>1
+* Nathalie Conte <sup>1
+* Michel Dumontier <sup>3
 * Donal Fellows <sup>4
 * Alejandra Gonzalez-Beltran <sup>5
-* Philipp Gormanns6, 
-* Janna Hastings1,
-* Melissa A Haendel7, 
-* Henning Hermjakob1, 
-* Jean-Karim Hériché8, 
-* Jon C Ison9, 
-* Rafael C Jimenez2, 
-* Simon Jupp1, 
-* Nick Juty1, 
-* Camille Laibe1, 
-* Nicolas Le Novère1,10, 
-* James Malone1, 
-* Maria Jesus Martin1, 
-* Johanna R McEntyre1, 
-* Chris Morris11, 
-* Juha Muilu12, 
-* Wolfgang Müller13, 
-* Christopher J Mungall14, 
-* Philippe Rocca-Serra5, 
-* Susanna-Assunta Sansone5, 
-* Murat Sariyar15,16, 
-* Jacky L Snoep17,18, 
-* Natalie J Stanford4, 
-* Neil Swainston19, 
-* Nicole L Washington14, 
-* Alan R Williams4, 
-* Katherine Wolstencroft20, 
-* Carole Goble4, 
-* Helen Parkinson1 
+* Philipp Gormanns <sup>6 
+* Janna Hastings <sup>1
+* Melissa A Haendel <sup>7
+* Henning Hermjakob <sup>1
+* Jean-Karim Hériché <sup>8
+* Jon C Ison <sup>9
+* Rafael C Jimenez <sup>2
+* Simon Jupp <sup>1
+* Nick Juty <sup>1
+* Camille Laibe <sup>1
+* Nicolas Le Novère <sup>1,10
+* James Malone <sup>1
+* Maria Jesus Martin <sup>1
+* Johanna R McEntyre <sup>1
+* Chris Morris <sup>11
+* Juha Muilu <sup>12
+* Wolfgang Müller <sup>13
+* Christopher J Mungall <sup>14
+* Philippe Rocca-Serra <sup>5
+* Susanna-Assunta Sansone <sup>5
+* Murat Sariyar <sup>15,16
+* Jacky L Snoep <sup>17,18
+* Natalie J Stanford <sup>4
+* Neil Swainston <sup>19
+* Nicole L Washington <sup>14
+* Alan R Williams <sup>4
+* Katherine Wolstencroft <sup>20
+* Carole Goble <sup>4
+* Helen Parkinson <sup>1 
 
 1.	European Bioinformatics Institute (EMBL-EBI), European Molecular Biology Laboratory, Wellcome Trust Genome Campus, Hinxton, Cambridge, United Kingdom
 2.	ELIXIR Hub, Wellcome Trust Genome Campus, Hinxton, Cambridge, United Kingdom
