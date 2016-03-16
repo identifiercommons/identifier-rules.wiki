@@ -10,16 +10,16 @@ _This is a wiki adaptation of the [10 Simple rules for design, provision, and re
 
 # 10 Simple rules for design, provision, and reuse of identifiers for web-based life science data
 
-1. [Use established identifiers](1-Use-established-identifiers)
-2. [Design identifiers for use by others](2-Design-identifiers-for-use-by-others)
-3. [Help local identifiers travel well: document Prefix and Namespace](3-Document-Prefix-and-Namespace)
-4. [Opt for simple durable web resolution](4-Simple-durable-web-resolution)
-5. [Avoid embedding meaning](5-Avoid-embedding-meaning)
-6. [Make URIs clear and findable](6-Make-URIs-clear-and-findable)
-7. [Implement a version management policy](7-Implement-a-version-management-policy)
-8. [Do not re-assign or delete identifiers](8-Do-not-re-assign-or-delete-identifiers)
-9. [Document the identifiers you issue and use](9-Document-the-identifiers-you-issue-and-use)
-10. [Reference responsibly](10-Reference-responsibly)
+1. [Use established identifiers](https://w3id.org/id-rules/1)
+2. [Design identifiers for use by others](https://w3id.org/id-rules/2)
+3. [Help local identifiers travel well: document Prefix and Namespace](https://w3id.org/id-rules/3)
+4. [Opt for simple durable web resolution](https://w3id.org/id-rules/4)
+5. [Avoid embedding meaning](https://w3id.org/id-rules/5)
+6. [Make URIs clear and findable](https://w3id.org/id-rules/6)
+7. [Implement a version management policy](https://w3id.org/id-rules/7)
+8. [Do not re-assign or delete identifiers](https://w3id.org/id-rules/8)
+9. [Document the identifiers you issue and use](https://w3id.org/id-rules/9)
+10. [Reference responsibly](https://w3id.org/id-rules/10)
 
 ## Introduction
 
