@@ -72,4 +72,4 @@ Adaptations for this wiki were made by:
 
 ## Corresponding authors
 
-E-mail: mcmurry.julie@gmail.com, parkinson@ebi.ac.uk
+E-mail: mcmurryj at oregonstate dot edu, parkinson@ebi.ac.uk
